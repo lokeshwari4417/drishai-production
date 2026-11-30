@@ -1,8 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import ScreeningWizard from "./screening-wizard";
 
-export const dynamic = "force-dynamic";
-
 export default async function NewScreeningPage() {
   const patient = await prisma.patient.findFirst({ orderBy: { createdAt: "asc" } }).catch(() => null);
 

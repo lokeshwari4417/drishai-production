@@ -1,8 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import ScanUpload from "@/components/scan-upload";
 
-export const dynamic = "force-dynamic";
-
 export default async function PatientScanPage() {
   const patient = await prisma.patient.findFirst({ orderBy: { createdAt: "asc" } }).catch(() => null);
 
