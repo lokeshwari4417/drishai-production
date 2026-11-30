@@ -1,0 +1,264 @@
+{
+  "attempts": [
+    {
+      "id": "att-1795962392163-g1vnv",
+      "timestamp": "2026-11-29T14:26:32.163Z",
+      "module": "spot_the_lesion",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "lesionMetrics": {
+        "isHealthyCase": true,
+        "correctlyIdentifiedCount": 1,
+        "missedCount": 0,
+        "falsePositiveCount": 0,
+        "totalClinicalCount": 0,
+        "precisionPct": 100,
+        "recallPct": 100,
+        "meanIoU": 1,
+        "identificationAccuracyPct": 100,
+        "passed": true,
+        "matchedCategories": [],
+        "missedCategories": [],
+        "extraCategories": [],
+        "perUserAnnotation": [],
+        "annotationProvenanceNote": "Verified healthy baseline case with zero diabetic lesions."
+      }
+    },
+    {
+      "id": "att-1795962392159-2khyd",
+      "timestamp": "2026-11-29T14:26:32.159Z",
+      "module": "human_vs_ai",
+      "sessionId": "sess-1795962392148-ou8eb",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "userGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "gradeDelta": 0
+    },
+    {
+      "id": "att-1795962355994-slhkt",
+      "timestamp": "2026-11-29T14:25:55.994Z",
+      "module": "spot_the_lesion",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "lesionMetrics": {
+        "isHealthyCase": true,
+        "correctlyIdentifiedCount": 1,
+        "missedCount": 0,
+        "falsePositiveCount": 0,
+        "totalClinicalCount": 0,
+        "precisionPct": 100,
+        "recallPct": 100,
+        "meanIoU": 1,
+        "identificationAccuracyPct": 100,
+        "passed": true,
+        "matchedCategories": [],
+        "missedCategories": [],
+        "extraCategories": [],
+        "perUserAnnotation": [],
+        "annotationProvenanceNote": "Verified healthy baseline case with zero diabetic lesions."
+      }
+    },
+    {
+      "id": "att-1795962355988-qulxn",
+      "timestamp": "2026-11-29T14:25:55.988Z",
+      "module": "human_vs_ai",
+      "sessionId": "sess-1795962355981-loyzj",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "userGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "gradeDelta": 0
+    },
+    {
+      "id": "att-1795962254569-qkobs",
+      "timestamp": "2026-11-29T14:24:14.569Z",
+      "module": "spot_the_lesion",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "lesionMetrics": {
+        "isHealthyCase": true,
+        "correctlyIdentifiedCount": 1,
+        "missedCount": 0,
+        "falsePositiveCount": 0,
+        "totalClinicalCount": 0,
+        "precisionPct": 100,
+        "recallPct": 100,
+        "meanIoU": 1,
+        "identificationAccuracyPct": 100,
+        "passed": true,
+        "matchedCategories": [],
+        "missedCategories": [],
+        "extraCategories": [],
+        "perUserAnnotation": [],
+        "annotationProvenanceNote": "Verified healthy baseline case with zero diabetic lesions."
+      }
+    },
+    {
+      "id": "att-1795962254564-natn2",
+      "timestamp": "2026-11-29T14:24:14.564Z",
+      "module": "human_vs_ai",
+      "sessionId": "sess-1795962254559-x8xm7",
+      "caseId": "case-normal-os-01",
+      "caseCode": "DR-101",
+      "caseTitle": "Healthy Left Fundus Baseline",
+      "stage": 1,
+      "groundTruthGrade": 0,
+      "userGrade": 0,
+      "aiGrade": null,
+      "aiConfidence": null,
+      "aiIsMock": false,
+      "isCorrect": true,
+      "referableMatch": true,
+      "gradeDelta": 0
+    }
+  ],
+  "sessions": [
+    {
+      "id": "sess-1795962392148-ou8eb",
+      "level": "all",
+      "caseIds": [
+        "case-normal-os-01",
+        "case-mild-npdr-05",
+        "case-mod-exudates-06",
+        "case-severe-npdr-08",
+        "case-pdr-nvd-04"
+      ],
+      "status": "in_progress",
+      "createdAt": "2026-11-29T14:26:32.148Z",
+      "answers": [
+        {
+          "caseId": "case-normal-os-01",
+          "caseCode": "DR-101",
+          "caseTitle": "Healthy Left Fundus Baseline",
+          "imagePath": "/training-cases/normal-left-eye.jpg",
+          "userGrade": 0,
+          "aiGrade": null,
+          "aiConfidence": null,
+          "aiIsMock": false,
+          "groundTruthGrade": 0,
+          "userCorrect": true,
+          "aiCorrect": null,
+          "gradeDelta": 0,
+          "submittedAt": "2026-11-29T14:26:32.159Z"
+        }
+      ]
+    },
+    {
+      "id": "sess-1795962355981-loyzj",
+      "level": "all",
+      "caseIds": [
+        "case-normal-os-01",
+        "case-mild-npdr-05",
+        "case-mod-exudates-06",
+        "case-severe-npdr-08",
+        "case-pdr-nvd-04"
+      ],
+      "status": "in_progress",
+      "createdAt": "2026-11-29T14:25:55.981Z",
+      "answers": [
+        {
+          "caseId": "case-normal-os-01",
+          "caseCode": "DR-101",
+          "caseTitle": "Healthy Left Fundus Baseline",
+          "imagePath": "/training-cases/normal-left-eye.jpg",
+          "userGrade": 0,
+          "aiGrade": null,
+          "aiConfidence": null,
+          "aiIsMock": false,
+          "groundTruthGrade": 0,
+          "userCorrect": true,
+          "aiCorrect": null,
+          "gradeDelta": 0,
+          "submittedAt": "2026-11-29T14:25:55.988Z"
+        }
+      ]
+    },
+    {
+      "id": "sess-1795962254559-x8xm7",
+      "level": "all",
+      "caseIds": [
+        "case-normal-os-01",
+        "case-mild-npdr-05",
+        "case-mod-exudates-06",
+        "case-severe-npdr-08",
+        "case-pdr-nvd-04"
+      ],
+      "status": "in_progress",
+      "createdAt": "2026-11-29T14:24:14.559Z",
+      "answers": [
+        {
+          "caseId": "case-normal-os-01",
+          "caseCode": "DR-101",
+          "caseTitle": "Healthy Left Fundus Baseline",
+          "imagePath": "/training-cases/normal-left-eye.jpg",
+          "userGrade": 0,
+          "aiGrade": null,
+          "aiConfidence": null,
+          "aiIsMock": false,
+          "groundTruthGrade": 0,
+          "userCorrect": true,
+          "aiCorrect": null,
+          "gradeDelta": 0,
+          "submittedAt": "2026-11-29T14:24:14.564Z"
+        }
+      ]
+    },
+    {
+      "id": "sess-1795961438663-lz9p4",
+      "level": "all",
+      "caseIds": [
+        "case-normal-os-01",
+        "case-mild-npdr-05",
+        "case-mod-exudates-06",
+        "case-severe-npdr-08",
+        "case-pdr-nvd-04"
+      ],
+      "status": "in_progress",
+      "createdAt": "2026-11-29T14:10:38.663Z",
+      "answers": []
+    }
+  ],
+  "passingThreshold": 75,
+  "minCasesPerStage": 2,
+  "instructorUnlockAll": false,
+  "completedLearningTopics": []
+}
